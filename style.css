@@ -1,0 +1,418 @@
+/* estilo geral */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #000;
+    height: 100vh;
+}
+
+.interface {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.flex {
+    display: flex;
+}
+
+h2.titulo-especialidades {
+    color: #ffffff;
+    font-size: 40px;
+    text-align: center;
+}
+
+h2.titulo-especialidades span {
+    color: #FF0000;
+}
+
+button:hover {
+    box-shadow: 0px 0px 8px #ff00009f;
+    transform: scale(1.05);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* estilo cabecalio */
+header {
+    padding: 40px 4%;
+}
+
+header>.interface {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a {
+    color: #4e4e4e;
+    text-decoration: none;
+    display: inline-block;
+    transition: .3s;
+}
+
+header a:hover {
+    color: #fff;
+    transform: scale(1.05);
+}
+
+header nav ul {
+    list-style-type: none;
+}
+
+header nav ul li {
+    display: inline-block;
+    padding: 0 40px;
+}
+
+.btn-contato button {
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 700;
+    background-color: #FF0000;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .2s;
+    margin: 0px 50px;
+}
+
+/* estilo topo do site */
+section.topo-do-site {
+    padding: 40px 4%;
+}
+
+section.topo-do-site .flex {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding-left: 80px;
+    margin-top: -120px;
+}
+
+.topo-do-site h1 {
+    color: #fff;
+    font-size: 48px;
+    line-height: 40px;
+}
+
+.topo-do-site h1 span {
+    color: #FF0000
+}
+
+/* texto do meio */
+.topo-do-site .texto-topo-site p {
+    color: #fff;
+    margin: 20px 50px;
+    text-align: justify;
+}
+
+/* texto sobre mim */
+.topo-do-site .texto-topo-site h1 {
+    margin: 80px 50px;
+}
+
+.img-topo-site img {
+    width: 500px;
+    height: auto;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+}
+
+.topo-do-site .texto-topo-site p {
+    max-width: 500px;
+    margin-top: -50px;
+}
+
+.topo-do-site .img-topo-site img {
+    position: relative;
+    animation: flutuar 2s ease-in-out infinite alternate;
+}
+
+@keyframes flutuar {
+    0% {
+        top: -15px;
+    }
+
+    100% {
+        top: 30px;
+    }
+}
+
+/* estilo das especialidades */
+section.especialidades {
+    padding: 40px 4%;
+}
+
+section.especialidades .flex {
+    gap: 60px;
+}
+
+.especialidades .especialidades-box {
+    color: #fff;
+    padding: 40px;
+    border-radius: 30px;
+    margin-top: 45px;
+    transition: .2s;
+}
+
+.especialidades .especialidades-box:hover {
+    box-shadow: 0px 0px 8px #ffffff83;
+    transform: scale(1.05);
+}
+
+.especialidades .especialidades-box i {
+    font-size: 70px;
+    color: #FF0000;
+}
+
+.especialidades .especialidades-box h3 {
+    font-size: 28px;
+    color: #8a0000;
+    margin: 15px 0px;
+}
+
+/* estilo sobre o pedro */
+section.pedro {
+    padding: 40px 4%;
+}
+
+.pedro .img-sobre img {
+    width: 300px;
+    margin-left: 140px;
+    margin-top: 50px;
+    height: auto;
+    border-radius: 30px;
+}
+
+
+.pedro .texto-pedro h2 {
+    color: #fff;
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-bottom: 25px;
+    text-align: justify;
+}
+
+.pedro .texto-pedro h2 span {
+    color: #FF0000;
+}
+
+.pedro .texto-pedro p {
+    color: #fff;
+    max-width: 500px;
+    margin-left: 50px;
+    text-align: justify;
+}
+
+/* estilo portifolio */
+section.portifolio {
+    padding: 80px 4%;
+    margin-top: 100px;
+}
+
+section.portifolio .flex {
+    justify-content: space-around;
+    margin-top: 60px;
+}
+
+.img-portifolio {
+    width: 360px;
+    height: 460px;
+    background-color: #FF0000;
+    background-size: cover;
+    background-position: 100% 0%;
+    transition: 4s;
+    border-radius: 40px;
+    cursor: pointer;
+    position: relative;
+}
+
+.img-portifolio:hover {
+    background-position: 100% 100%;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #0000009c;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: #fff;
+    opacity: 0;
+    transition: .5s;
+}
+
+.overlay:hover {
+    opacity: 1;
+}
+
+/* estilo rodapé */
+footer {
+    padding: 10px 4%;
+}
+
+.logo-footer img {
+    width: 150px;
+    height: auto;
+    margin-top: -10px;
+}
+
+footer .flex {
+    justify-content: space-between;
+}
+
+footer .line-footer {
+    padding: 20px 0;
+}
+
+.borda {
+    border-top: 2px solid #FF0000;
+}
+
+footer .btn-social button {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: none;
+    background-color: #ff0000;
+    font-size: 25px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: .2s;
+}
+
+footer .line-footer p i {
+    color: #FF0000;
+    font-size: 22px;
+    margin-left: 25px;
+}
+
+footer .line-footer p a {
+    color: #fff;
+    margin-left: 10px;
+}
+
+/* conversor para celular */
+@media screen and (max-width: 1020px) {
+    .flex{
+        flex-direction: column-reverse;
+    }
+
+    section.topo-do-site .flex {
+        flex-direction: column-reverse;
+        padding-left: 0;
+        margin-top: 0;
+        align-items: flex-start;
+    }
+
+    .interface {
+        margin: 0;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .topo-do-site h1,
+    .topo-do-site p {
+        text-align: center;
+        margin: 0;
+    }
+
+    .topo-do-site .texto-topo-site p {
+        margin: 10px 0;
+        max-width: opx;
+    }
+
+    .menu-desktop,
+    .btn-contato {
+        display: none;
+    }
+
+    .img-topo-site img {
+        width: 100%;
+        max-width: 600px;
+        margin-bottom: 500px;
+        margin: 0 auto;
+        display: block;
+    }
+
+    /* estilo das especialidades */
+    section.especialidades {
+        padding: 40px 5.5%;
+    }
+
+    /* sobre pedro */
+    .pedro .img-sobre img {
+        width: 300px;
+        margin-left: 10px;
+        margin-top: 50px;
+        height: auto;
+        border-radius: 30px;
+    }
+
+    .pedro .texto-pedro h2 {
+        font-size: 30px;
+        margin-top: 0px;
+        margin-left: 0px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .pedro .texto-pedro p {
+        max-width: 500px;
+        margin-left: 0px;
+        text-align: justify;
+    }
+
+    .especialidades .especialidades-box {
+        padding: 30px;
+        border-radius: 30px;
+        margin-top: 30px;
+        transition: .2s;
+    }
+
+    /* portifolio */
+
+    section.portifolio {
+        padding: 80px 8%;
+        margin-top: 100px;
+    }
+
+    .img-portifolio {
+        width: 100%;
+        max-width: 360px;
+        margin: 0 auto;
+        
+    }
+
+    section.portifolio .flex {
+        gap: 60px;
+    }
+
+    /* rodape */
+    footer .flex {
+        flex-direction: column;
+    }
+
+    footer .line-footer {
+        text-align: center;
+    }
+
+}
